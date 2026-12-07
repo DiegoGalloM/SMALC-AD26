@@ -6,7 +6,7 @@ La diferencia con la Sesión 7: ahí el cuerpo del dron (`dron.py`) era una caja
 
 ## El reto (`reto_gate/`)
 
-1. En VSCode abre la carpeta `sesion-08-integracion/reto_gate` (si no la tienes, `git pull`).
+1. En VSCode abre la carpeta `sesion-08b-integracion/reto_gate` (si no la tienes, `git pull`).
 2. Instala lo necesario (una sola vez):
    ```bash
    pip install opencv-python djitellopy

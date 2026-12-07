@@ -86,7 +86,7 @@ En la primera línea de cada actividad cambia `"simulador"` por:
 
 ### Montaje del zigzag
 
-- Marcadores `DICT_4X4_50` con IDs 0, 1 y 2 (se generan con `sesion-08-arucos-gates/herramientas/generar_marcadores.py`).
+- Marcadores `DICT_4X4_50` con IDs 0, 1 y 2 (se generan con `sesion-08a-arucos-gates/herramientas/generar_marcadores.py`).
 - **Mide el lado del cuadro negro del marcador impreso** y escríbelo en `ARUCO_LADO_CM` de `dron.py`. De ese número sale `s.distancia`.
 - `LADOS` (en la actividad) dice hacia dónde gira el dron para buscar cada ArUco. Ajústalo a como hayan quedado los marcadores.
 - `DISTANCIA_DE_LLEGADA` es qué tan cerca llega a cada marcador antes de buscar el siguiente.
