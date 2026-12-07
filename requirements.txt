@@ -1,0 +1,17 @@
+# Librerías de Python que usa el material del curso.
+# Instalar una sola vez con:  pip install -r requirements.txt
+
+# Control del dron Tello
+djitellopy
+
+# Visión (incluye cv2.aruco, que se usa en las sesiones de ArUcos).
+# Instala solo uno de opencv-python / opencv-contrib-python; con este basta.
+opencv-contrib-python>=4.7
+
+numpy
+
+# Solo para graficar los CSV de la sesión 5 (graficar_csv.py)
+matplotlib
+
+# Solo para el demo de YOLO de la sesión 2 (demo_yolo.py)
+ultralytics

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# Archivos binarios
+*.png binary
+*.jpg binary
+*.mp4 binary

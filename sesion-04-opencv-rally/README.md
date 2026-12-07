@@ -51,4 +51,4 @@ Las dos últimas te preguntan qué imagen usar: escribe solo el nombre (`frutas`
 - **Presentación:** abre `presentacion/taller-opencv.html` en el navegador y navega con las flechas ← → (o con el clicker).
 - **Demo de apertura:** `demo/demo_gancho.py` (teclas 1–8 cambian el efecto).
 - **Marcador del rally:** abre `marcador.html` en el proyector (tecla **P** = modo proyector).
-- **Guía completa, claves y soluciones:** en la rama `instructores`.
+- **Guía completa, claves y soluciones:** en el repositorio privado de staff (no público).

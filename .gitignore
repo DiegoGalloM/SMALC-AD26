@@ -4,12 +4,9 @@ __pycache__/
 .vscode/
 *.pt
 
-# Material del staff (respuestas y soluciones): solo vive en la rama "instructores"
-sesion-04-opencv-rally/instructores/
-sesion-07-maquinas-de-estados/instructores/
-sesion-08-integracion/instructores/
-sesion-10-integracion-final/instructores/
-sesion-11-rally-general/instructores/
+# Material del staff (respuestas y soluciones): vive en el repositorio privado, nunca aquí.
+# Red de seguridad para no subirlo por accidente.
+sesion-*/instructores/
 
 # Puntos del marcador en vivo (se crean al usarlo)
 sesion-11-rally-general/marcador/marcador_datos.json

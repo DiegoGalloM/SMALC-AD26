@@ -6,7 +6,7 @@ La diferencia con la Sesión 7: ahí el cuerpo del dron (`dron.py`) era una caja
 
 ## El reto (`reto_gate/`)
 
-1. En VSCode abre la carpeta `sesion-08-integracion/reto_gate` (si no la tienes, `git pull`).
+1. En VSCode abre la carpeta `sesion-08b-integracion/reto_gate` (si no la tienes, `git pull`).
 2. Instala lo necesario (una sola vez):
    ```bash
    pip install opencv-python djitellopy
@@ -46,4 +46,4 @@ EN_TIERRA ─t─► BUSCANDO ─ve la gate─► CENTRANDO ─centrada─► AC
 ## Para el staff
 
 - **Presentación:** abre `presentacion/integracion.html` en el navegador (← → o clicker). Incluye el recap con preguntas que se revelan con un clic, una demo interactiva de cómo ve el dron la gate y la guía del reto.
-- **Guía, tiempos y soluciones:** en la rama `instructores`.
+- **Guía, tiempos y soluciones:** en el repositorio privado de staff (no público).

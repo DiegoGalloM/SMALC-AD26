@@ -86,7 +86,7 @@ En la primera línea de cada actividad cambia `"simulador"` por:
 
 ### Montaje del zigzag
 
-- Marcadores `DICT_4X4_50` con IDs 0, 1 y 2 (se generan con `sesion-08-arucos-gates/herramientas/generar_marcadores.py`).
+- Marcadores `DICT_4X4_50` con IDs 0, 1 y 2 (se generan con `sesion-08a-arucos-gates/herramientas/generar_marcadores.py`).
 - **Mide el lado del cuadro negro del marcador impreso** y escríbelo en `ARUCO_LADO_CM` de `dron.py`. De ese número sale `s.distancia`.
 - `LADOS` (en la actividad) dice hacia dónde gira el dron para buscar cada ArUco. Ajústalo a como hayan quedado los marcadores.
 - `DISTANCIA_DE_LLEGADA` es qué tan cerca llega a cada marcador antes de buscar el siguiente.
@@ -97,7 +97,7 @@ En la primera línea de cada actividad cambia `"simulador"` por:
 - **Mide el ancho de la parte azul de Blu** en la imagen impresa y escríbelo en `ANCHO_DE_BLU_CM`. Si la distancia en pantalla no coincide con la real, ajusta ese número (o `FOCAL`).
 - Que no haya otras cosas azules a la vista: el dron persigue la mancha azul más grande.
 - En el Tello real no hay forma de medir la distancia verdadera: la barra de rescate se llena mientras el estado sea `RESCATANDO` y las funciones sigan viendo a Blu.
-- Las soluciones están en `instructores/` (esa carpeta no se sube a `master`, igual que en las otras sesiones).
+- Las soluciones están en el repositorio privado de staff (no público).
 
 ### Qué cambió contra la Lección 2 de la Sesión 8
 
