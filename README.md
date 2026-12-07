@@ -1,12 +1,12 @@
 # SMALC AD26 — Programación de drones Tello
 
-Material del curso de programación con drones **DJI Tello** de **SMALC** (Sin Miedo A La Corriente), el programa de divulgación de ciencia y tecnología de [VANTTEC](https://www.vanttec.com/#/smalc), Tec de Monterrey.
+Material del curso de programación con drones **DJI Tello** de **SMALC** (Sin Miedo A La Corriente), una colaboración entre [VANTTEC](https://www.vanttec.com/#/smalc) (Tec de Monterrey) y SEIRS.
 
 ## ¿Qué es este curso?
 
 Un curso práctico en Python donde el dron pasa de "despegar y aterrizar" a **ver, corregirse solo y tomar decisiones**: leer sus sensores, usar la cámara con OpenCV, controlar su movimiento con control proporcional (P), seguir objetos, reconocer marcadores ArUco, organizar su comportamiento con máquinas de estados y, al final, rescatar a Blu en un rally.
 
-Está pensado para niñas y niños de alrededor de 12 años. Cada sesión trae presentación, actividades con partes por completar (busca **✏️** o `TODO`) y, casi siempre, un simulador o una webcam para practicar antes de volar de verdad.
+Está pensado para niñas y niños desde los 12 años. Cada sesión trae presentación, actividades con partes por completar (busca **✏️** o `TODO`) y, casi siempre, un simulador o una webcam para practicar antes de volar de verdad.
 
 ## Sesiones
 
@@ -75,4 +75,4 @@ Cada sesión vive en su propia carpeta. Si agregas una sesión o reto nuevo, cre
 
 ## Créditos
 
-Mantenido por el equipo de VANTTEC como parte de SMALC.
+Mantenido por VANTTEC y SEIRS como parte de SMALC.
