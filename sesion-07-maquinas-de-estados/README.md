@@ -53,4 +53,4 @@ Tu archivo es el **cerebro**; `dron.py` es el **cuerpo** (no necesitas modificar
 ## Para el staff
 
 - **Presentación:** abre `presentacion/maquinas-de-estados.html` en el navegador y navega con ← → (o con el clicker). Tiene diagramas animados y un juego interactivo ("juega a ser la máquina").
-- **Guía completa, tiempos y soluciones:** en la rama `instructores`.
+- **Guía completa, tiempos y soluciones:** en el repositorio privado de staff (no público).

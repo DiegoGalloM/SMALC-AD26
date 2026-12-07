@@ -46,4 +46,4 @@ EN_TIERRA ─t─► BUSCANDO ─ve la gate─► CENTRANDO ─centrada─► AC
 ## Para el staff
 
 - **Presentación:** abre `presentacion/integracion.html` en el navegador (← → o clicker). Incluye el recap con preguntas que se revelan con un clic, una demo interactiva de cómo ve el dron la gate y la guía del reto.
-- **Guía, tiempos y soluciones:** en la rama `instructores`.
+- **Guía, tiempos y soluciones:** en el repositorio privado de staff (no público).
